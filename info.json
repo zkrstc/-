@@ -1,0 +1,45 @@
+{
+  "nickname": "楽楽楽楽楽楽",
+  "description": "北京 | 34岁 | 大学本科 | 未婚 | 180cm | 20001-50000元",
+  "user_id": "1219118513",
+  "ip_location": "北京",
+  "url": "https://album.zhenai.com/u/1219118513",
+  "crawl_time": "2026-03-26T13:04:23.445661",
+  "avatar_downloaded": true,
+  "avatar_url": "https://photo.zastatic.com/images/photo/304780/1219118513/242743467874218945.png",
+  "album_photos": [
+    {
+      "filename": "photo_1.png",
+      "url": "https://photo.zastatic.com/images/photo/304780/1219118513/61124534030465573.png"
+    },
+    {
+      "filename": "photo_2.png",
+      "url": "https://photo.zastatic.com/images/photo/304780/1219118513/68970645042112283.png"
+    },
+    {
+      "filename": "photo_3.png",
+      "url": "https://photo.zastatic.com/images/photo/304780/1219118513/022115420489624764.png"
+    },
+    {
+      "filename": "photo_4.png",
+      "url": "https://photo.zastatic.com/images/photo/304780/1219118513/570651049202113807.png"
+    },
+    {
+      "filename": "photo_5.png",
+      "url": "https://photo.zastatic.com/images/photo/304780/1219118513/242743467874218945.png"
+    },
+    {
+      "filename": "photo_6.png",
+      "url": "https://photo.zastatic.com/images/photo/304780/1219118513/14782137512146201654.png"
+    },
+    {
+      "filename": "photo_7.png",
+      "url": "https://photo.zastatic.com/images/photo/304780/1219118513/14828677909307415191.png"
+    },
+    {
+      "filename": "photo_8.png",
+      "url": "https://photo.zastatic.com/images/photo/304780/1219118513/382145496924191700.png"
+    }
+  ],
+  "album_photo_count": 8
+}
